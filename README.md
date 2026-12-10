@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+SafePaws – React Frontend Practice Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+About the Project
 
-## Available Scripts
+SafePaws is a frontend practice project developed as an opportunity to explore React and gain hands-on experience with modern frontend development.
 
-In the project directory, you can run:
+The frontend was independently implemented by me as a learning project using React. The backend and API were provided by another developer for testing and integration purposes.
 
-### `npm start`
+The main goal was to understand how a React application is structured and how to connect a frontend application to an external API.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+My Contribution
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+My work focused on the frontend implementation and experimentation, including:
 
-### `npm test`
+Working with React components and component structure.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Using React Hooks for managing application logic.
 
-### `npm run build`
+Practicing API requests and handling responses.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Exploring authentication and login functionality through the provided API.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Working with Redux Toolkit for state management.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Organizing frontend code into reusable components, hooks, and utilities.
 
-### `npm run eject`
+Note: The backend and API were provided by another developer. This repository contains my frontend implementation and practice work.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Technologies Used
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+React
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+JavaScript
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Vite
 
-## Learn More
+Redux Toolkit
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+React Redux
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Material UI
 
-### Code Splitting
+HTML
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+CSS
 
-### Analyzing the Bundle Size
+REST API
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Getting Started
 
-### Making a Progressive Web App
+Prerequisites
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Node.js
 
-### Advanced Configuration
+npm
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Installation
 
-### Deployment
+Clone the repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+git clone https://github.com/dimetzi/Safepaws.git
 
-### `npm run build` fails to minify
+Navigate to the project directory:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+cd Safepaws
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+Open the local URL displayed in your terminal.
+
+Important Note
+
+The API used during development was provided by the original developer and may no longer be available. Therefore, some application features, such as authentication and data retrieval, may not work as expected.
+
+Purpose
+
+The main purpose of this project was to gain practical experience with React, understand frontend application architecture, and learn how to integrate an external API into a web application.
