@@ -1,43 +1,26 @@
 🐾 SafePaws
 
-React Frontend Practice Project
+<p align="center">   <strong>React Frontend Practice Project</strong>   <br/>   Exploring React, Redux Toolkit and REST API integration. </p>
 
-A hands-on frontend project focused on learning React, building reusable components, managing application state, and integrating REST APIs.
+<p align="center">   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" />   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" />   <img src="https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white" />   <img src="https://img.shields.io/badge/Redux_Toolkit-State_Management-764ABC?logo=redux&logoColor=white" /> </p>
 
+📖 About
 
-
-
-
-
-📌 About the Project
-
-SafePaws is a frontend practice project developed to gain practical experience with modern frontend technologies.
+SafePaws is a frontend practice project created to gain hands-on experience with React and modern frontend development.
 
 The frontend was independently implemented by me using React. The backend and API were provided by another developer for testing and integration purposes.
 
-The main objective was to understand how a React application is structured and how frontend applications communicate with external APIs.
+The project focuses on understanding React application architecture, component organization, state management and communication with external APIs.
 
 💻 My Contribution
 
-My work focused on the frontend implementation, including:
+<table>   <tr>     <td>⚛️</td>     <td><strong>React Components</strong></td>     <td>Building and organizing reusable components.</td>   </tr>   <tr>     <td>🪝</td>     <td><strong>React Hooks</strong></td>     <td>Managing application logic and component behavior.</td>   </tr>   <tr>     <td>🔗</td>     <td><strong>API Integration</strong></td>     <td>Making API requests and handling responses.</td>   </tr>   <tr>     <td>🔐</td>     <td><strong>Authentication</strong></td>     <td>Practicing login and authentication functionality.</td>   </tr>   <tr>     <td>🗂️</td>     <td><strong>State Management</strong></td>     <td>Working with Redux Toolkit and React Redux.</td>   </tr> </table>
 
-Building and organizing reusable React components.
-
-Using React Hooks to manage application logic.
-
-Integrating REST API endpoints and handling responses.
-
-Exploring authentication and login functionality.
-
-Managing application state with Redux Toolkit.
-
-Organizing code into components, hooks, store, and utility modules.
-
-🛠️ Technologies
+🛠️ Tech Stack
 
 Technology
 
-Purpose
+Usage
 
 React
 
@@ -71,50 +54,32 @@ REST API
 
 Backend communication
 
-🚀 Getting Started
+🚀 Installation
 
-Prerequisites
-
-Node.js
-
-npm
-
-Installation
-
-Clone the repository:
+1. Clone the repository
 
 git clone https://github.com/dimetzi/Safepaws.git
 
-Navigate to the project folder:
+2. Navigate to the project folder
 
 cd Safepaws
 
-Install dependencies:
+3. Install dependencies
 
 npm install
 
-Start the development server:
+4. Start the development server
 
 npm run dev
 
-Open the local URL displayed in your terminal.
+🎯 Learning Goals
 
-📚 What I Learned
+This project provided practical experience with React development, reusable components, Hooks, Redux Toolkit, API integration and frontend project organization.
 
-Through this project, I had the opportunity to practice:
+⚠️ Important Note
 
-Understanding React component architecture.
+The backend and API were provided by the original developer and may no longer be available. Consequently, authentication and data retrieval features may not function as expected.
 
-Working with Hooks and state management.
-
-Connecting a frontend application to a REST API.
-
-Handling authentication-related functionality.
-
-Structuring a React project for better organization.
-
-⚠️ Notes
-
-The backend and API were provided by the original developer and may no longer be available. As a result, features such as authentication and data retrieval may not work correctly.
-
-This repository represents my own frontend implementation and learning experience with React.
+<p align="center">
+  <i>Built as a personal learning project to practice React and frontend development.</i>
+</p>
