@@ -2,7 +2,6 @@
 
 <p align="center">   <strong>React Frontend Practice Project</strong>   <br/>   Exploring React, Redux Toolkit and REST API integration. </p>
 
-<p align="center">   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" />   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" />   <img src="https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white" />   <img src="https://img.shields.io/badge/Redux_Toolkit-State_Management-764ABC?logo=redux&logoColor=white" /> </p>
 
 📖 About
 
